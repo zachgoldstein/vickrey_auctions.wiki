@@ -1,7 +1,3 @@
-
-
-
-
 # Vickrey Auctions!
 
 This is an application to facilitate vickrey-style auctions.
@@ -19,3 +15,5 @@ A Vickrey auction is a closed-bid type of auction for small numbers of items. Ex
 - The seller knows what everybody wants to pay!
 - The seller knows what the average bid is, more information to set the price if they decide to do another run of the item
 - The seller can see if the top bids are orders of magnitude higher. Good motivation to do one-off commissions
+
+See [User flows and Wireframes](https://github.com/zachgoldstein/vickrey_auctions/wiki/User-flows-and-wireframes) for a really rough description of how the applications links together
